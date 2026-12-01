@@ -6,7 +6,7 @@ Microsoft exams aren't cheap, but every so often there's a way to take one for f
 
 The same list is on my site at [ashiwanikumar.com/certification-vouchers](https://ashiwanikumar.com/certification-vouchers). You can leave your email there and I'll let you know when a new one opens.
 
-Last updated 30 Nov 2026.
+Last updated 1 Dec 2026.
 
 ## Open right now
 
@@ -19,7 +19,7 @@ Last updated 30 Nov 2026.
 | [Free exams through Enterprise Skills Initiative](https://ashiwanikumar.com/certification-vouchers/microsoft-enterprise-skills-initiative) | Various Microsoft certification exams | **Free** | No fixed end date | Ongoing |
 | [Microsoft certification voucher options overview](https://ashiwanikumar.com/certification-vouchers/microsoft-learn-answers-vouchers) | Various fundamentals exams through Virtual Training Days | **Various** | No fixed end date | Ongoing |
 | [Microsoft Skills for Jobs exam vouchers](https://ashiwanikumar.com/certification-vouchers/microsoft-skills-for-jobs-vouchers) | MS-203, AI-900, AZ-104, AZ-120, AZ-140, AZ-204, AZ-400, AZ-500, AZ-600, AZ-900, DP-100, DP-203, DP-300, DP-900, MB-210, MB-220, MB-230, MB-260, MB-800, MB-910, MB-920, MS-500, MS-600, MS-700, MS-720, MS-900, PL-100, PL-200, PL-300, PL-400 | **$15 per voucher (significant discount from standard price)** | No fixed end date | Ongoing |
-| [Microsoft Sales Certification Week (Asia, English)](https://ashiwanikumar.com/certification-vouchers/fastlane-asia-aibs-sales-en-2027-01-18) | AB-100, AB-410, AB-400, AB-620, AB-650, AB-730, AB-731, MD-102 | **Free exam voucher** | 18 Jan 2027 – 22 Jan 2027 | Coming up |
+| [Microsoft Sales Certification Week (Asia, English)](https://ashiwanikumar.com/certification-vouchers/fastlane-asia-aibs-sales-en-2027-01-18) | AB-100, AB-330, AB-400, AB-620, AB-650, AB-730, AB-731, GH-700, AB-410, MD-102 | **Free exam voucher** | 18 Jan 2027 – 22 Jan 2027 | Coming up |
 | [Microsoft Sales Certification Week (EMEA, French)](https://ashiwanikumar.com/certification-vouchers/fastlane-emea-aibs-sales-fr-2027-01-18) | AB-100, AB-330, AB-400, AB-620, AB-650, AB-730, AB-731, MD-102 | **Free exam voucher** | 18 Jan 2027 – 22 Jan 2027 | Coming up |
 | [Microsoft Sales Certification Week (EMEA, German)](https://ashiwanikumar.com/certification-vouchers/fastlane-emea-aibs-sales-de-2027-01-18) | AB-100, AB-330, AB-400, AB-620, AB-650, AB-730, AB-731, MD-102 | **Free exam voucher** | 18 Jan 2027 – 22 Jan 2027 | Coming up |
 | [Microsoft Sales Certification Week (EMEA, Italian)](https://ashiwanikumar.com/certification-vouchers/fastlane-emea-aibs-sales-it-2027-01-25) | AB-400, AB-620, AB-650, AB-730, AB-100, AB-330, AB-731, MD-102 | **Free exam voucher** | 25 Jan 2027 – 29 Jan 2027 | Coming up |
@@ -186,7 +186,7 @@ Coming up · Microsoft (run by Fast Lane) · **Free exam voucher**
 
 Three half-day live sessions for Microsoft partner sellers, preparing for the AB-730 and AB-731 exams. People who qualify get a free exam voucher through LevelUp, while they last.
 
-- **Exams:** AB-100, AB-410, AB-400, AB-620, AB-650, AB-730, AB-731, MD-102
+- **Exams:** AB-100, AB-330, AB-400, AB-620, AB-650, AB-730, AB-731, GH-700, AB-410, MD-102
 - **Dates:** 18 Jan 2027 – 22 Jan 2027
 - **Who can get it:** Microsoft partners. You register with your work email, and score 80% or more on your first LevelUp practice test to get a voucher. Vouchers are limited.
 - **How long the voucher lasts:** Check the LevelUp email for the expiry date
