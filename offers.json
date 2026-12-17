@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T06:15:07.432Z",
+  "updatedAt": "2026-12-17T18:15:07.541Z",
   "offers": [
     {
       "slug": "datacamp-az-900-50",
@@ -260,15 +260,15 @@
       "endDate": "2027-01-22T00:00:00.000Z",
       "exams": [
         "AB-100",
+        "AB-731",
+        "GH-700",
+        "AB-730",
         "MD-102",
         "AB-400",
         "AB-620",
-        "AB-650",
-        "AB-730",
-        "AB-731",
-        "GH-700"
+        "AB-650"
       ],
-      "lastVerifiedAt": "2026-12-17T06:15:02.190Z",
+      "lastVerifiedAt": "2026-12-17T18:15:02.349Z",
       "links": [
         {
           "label": "Register on Fast Lane",
@@ -287,7 +287,7 @@
       ],
       "summary": "Three half-day live sessions for Microsoft partner sellers, preparing for the AB-730 and AB-731 exams. People who qualify get a free exam voucher through LevelUp, while they last.",
       "title": "Microsoft Sales Certification Week (Asia, English)",
-      "updatedAt": "2026-12-17T06:15:02.190Z",
+      "updatedAt": "2026-12-17T18:15:02.418Z",
       "validity": "Check the LevelUp email for the expiry date"
     },
     {
@@ -298,15 +298,15 @@
       "endDate": "2027-01-22T00:00:00.000Z",
       "exams": [
         "AB-100",
+        "AB-731",
+        "MD-102",
+        "AB-730",
         "AB-410",
         "AB-400",
         "AB-620",
-        "AB-650",
-        "AB-730",
-        "AB-731",
-        "MD-102"
+        "AB-650"
       ],
-      "lastVerifiedAt": "2026-12-17T06:15:02.862Z",
+      "lastVerifiedAt": "2026-12-17T18:15:03.172Z",
       "links": [
         {
           "label": "Register on Fast Lane",
@@ -325,7 +325,7 @@
       ],
       "summary": "Three half-day live sessions for Microsoft partner sellers, preparing for the AB-730 and AB-731 exams. People who qualify get a free exam voucher through LevelUp, while they last.",
       "title": "Microsoft Sales Certification Week (EMEA, French)",
-      "updatedAt": "2026-12-17T06:15:02.862Z",
+      "updatedAt": "2026-12-17T18:15:03.172Z",
       "validity": "Check the LevelUp email for the expiry date"
     },
     {
@@ -335,16 +335,16 @@
       "eligibility": "Microsoft partners. You register with your work email, and score 80% or more on your first LevelUp practice test to get a voucher. Vouchers are limited.",
       "endDate": "2027-01-22T00:00:00.000Z",
       "exams": [
+        "AB-731",
+        "MD-102",
+        "AB-730",
         "AB-100",
         "AB-410",
         "AB-400",
         "AB-620",
-        "AB-650",
-        "AB-730",
-        "AB-731",
-        "MD-102"
+        "AB-650"
       ],
-      "lastVerifiedAt": "2026-12-17T06:15:03.457Z",
+      "lastVerifiedAt": "2026-12-17T18:15:03.774Z",
       "links": [
         {
           "label": "Register on Fast Lane",
@@ -363,7 +363,7 @@
       ],
       "summary": "Three half-day live sessions for Microsoft partner sellers, preparing for the AB-730 and AB-731 exams. People who qualify get a free exam voucher through LevelUp, while they last.",
       "title": "Microsoft Sales Certification Week (EMEA, German)",
-      "updatedAt": "2026-12-17T06:15:03.458Z",
+      "updatedAt": "2026-12-17T18:15:03.774Z",
       "validity": "Check the LevelUp email for the expiry date"
     },
     {
@@ -376,13 +376,13 @@
         "AB-620",
         "AB-650",
         "AB-730",
+        "AB-731",
+        "MD-102",
         "AB-100",
         "AB-410",
-        "AB-400",
-        "AB-731",
-        "MD-102"
+        "AB-400"
       ],
-      "lastVerifiedAt": "2026-12-17T06:15:05.507Z",
+      "lastVerifiedAt": "2026-12-17T18:15:05.753Z",
       "links": [
         {
           "label": "Register on Fast Lane",
@@ -401,7 +401,7 @@
       ],
       "summary": "Three half-day live sessions for Microsoft partner sellers, preparing for the AB-730 and AB-731 exams. People who qualify get a free exam voucher through LevelUp, while they last.",
       "title": "Microsoft Sales Certification Week (EMEA, Italian)",
-      "updatedAt": "2026-12-17T06:15:05.507Z",
+      "updatedAt": "2026-12-17T18:15:05.753Z",
       "validity": "Check the LevelUp email for the expiry date"
     },
     {
@@ -412,15 +412,15 @@
       "endDate": "2027-01-29T00:00:00.000Z",
       "exams": [
         "AB-100",
+        "AB-731",
+        "MD-102",
+        "AB-730",
         "AB-410",
         "AB-400",
         "AB-620",
-        "AB-650",
-        "AB-730",
-        "AB-731",
-        "MD-102"
+        "AB-650"
       ],
-      "lastVerifiedAt": "2026-12-17T06:15:04.862Z",
+      "lastVerifiedAt": "2026-12-17T18:15:05.172Z",
       "links": [
         {
           "label": "Register on Fast Lane",
@@ -439,7 +439,7 @@
       ],
       "summary": "Three half-day live sessions for Microsoft partner sellers, preparing for the AB-730 and AB-731 exams. People who qualify get a free exam voucher through LevelUp, while they last.",
       "title": "Microsoft Sales Certification Week (EMEA, English)",
-      "updatedAt": "2026-12-17T06:15:04.862Z",
+      "updatedAt": "2026-12-17T18:15:05.172Z",
       "validity": "Check the LevelUp email for the expiry date"
     },
     {
@@ -449,16 +449,16 @@
       "eligibility": "Microsoft partners. You register with your work email, and score 80% or more on your first LevelUp practice test to get a voucher. Vouchers are limited.",
       "endDate": "2027-01-29T00:00:00.000Z",
       "exams": [
+        "AB-731",
+        "MD-102",
+        "AB-730",
         "AB-100",
         "AB-410",
         "AB-400",
         "AB-620",
-        "AB-650",
-        "AB-730",
-        "AB-731",
-        "MD-102"
+        "AB-650"
       ],
-      "lastVerifiedAt": "2026-12-17T06:15:06.321Z",
+      "lastVerifiedAt": "2026-12-17T18:15:06.353Z",
       "links": [
         {
           "label": "Register on Fast Lane",
@@ -477,7 +477,7 @@
       ],
       "summary": "Three half-day live sessions for Microsoft partner sellers, preparing for the AB-730 and AB-731 exams. People who qualify get a free exam voucher through LevelUp, while they last.",
       "title": "Microsoft Sales Certification Week (EMEA, Spanish)",
-      "updatedAt": "2026-12-17T06:15:06.322Z",
+      "updatedAt": "2026-12-17T18:15:06.353Z",
       "validity": "Check the LevelUp email for the expiry date"
     },
     {
@@ -488,15 +488,15 @@
       "endDate": "2027-01-29T00:00:00.000Z",
       "exams": [
         "AB-100",
+        "AB-731",
+        "MD-102",
+        "AB-730",
         "AB-410",
         "AB-400",
         "AB-620",
-        "AB-650",
-        "AB-730",
-        "AB-731",
-        "MD-102"
+        "AB-650"
       ],
-      "lastVerifiedAt": "2026-12-17T06:15:03.962Z",
+      "lastVerifiedAt": "2026-12-17T18:15:04.388Z",
       "links": [
         {
           "label": "Register on Fast Lane",
@@ -515,7 +515,7 @@
       ],
       "summary": "Three half-day live sessions for Microsoft partner sellers, preparing for the AB-730 and AB-731 exams. People who qualify get a free exam voucher through LevelUp, while they last.",
       "title": "Microsoft Sales Certification Week (Americas, English)",
-      "updatedAt": "2026-12-17T06:15:03.963Z",
+      "updatedAt": "2026-12-17T18:15:04.388Z",
       "validity": "Check the LevelUp email for the expiry date"
     },
     {
@@ -525,16 +525,16 @@
       "eligibility": "Microsoft partners. You register with your work email, and score 80% or more on your first LevelUp practice test to get a voucher. Vouchers are limited.",
       "endDate": "2027-02-26T00:00:00.000Z",
       "exams": [
+        "AB-731",
+        "MD-102",
+        "AB-730",
         "AB-100",
         "AB-410",
         "AB-400",
         "AB-620",
-        "AB-650",
-        "AB-730",
-        "AB-731",
-        "MD-102"
+        "AB-650"
       ],
-      "lastVerifiedAt": "2026-12-17T06:15:06.905Z",
+      "lastVerifiedAt": "2026-12-17T18:15:06.950Z",
       "links": [
         {
           "label": "Register on Fast Lane",
@@ -553,7 +553,7 @@
       ],
       "summary": "Three half-day live sessions for Microsoft partner sellers, preparing for the AB-730 and AB-731 exams. People who qualify get a free exam voucher through LevelUp, while they last.",
       "title": "Microsoft Sales Certification Week (Americas, Portuguese)",
-      "updatedAt": "2026-12-17T06:15:06.906Z",
+      "updatedAt": "2026-12-17T18:15:06.950Z",
       "validity": "Check the LevelUp email for the expiry date"
     },
     {
@@ -563,16 +563,16 @@
       "eligibility": "Microsoft partners. You register with your work email, and score 80% or more on your first LevelUp practice test to get a voucher. Vouchers are limited.",
       "endDate": "2027-02-26T00:00:00.000Z",
       "exams": [
+        "AB-731",
+        "MD-102",
+        "AB-730",
         "AB-100",
         "AB-410",
         "AB-400",
         "AB-620",
-        "AB-650",
-        "AB-730",
-        "AB-731",
-        "MD-102"
+        "AB-650"
       ],
-      "lastVerifiedAt": "2026-12-17T06:15:07.432Z",
+      "lastVerifiedAt": "2026-12-17T18:15:07.541Z",
       "links": [
         {
           "label": "Register on Fast Lane",
@@ -591,7 +591,7 @@
       ],
       "summary": "Three half-day live sessions for Microsoft partner sellers, preparing for the AB-730 and AB-731 exams. People who qualify get a free exam voucher through LevelUp, while they last.",
       "title": "Microsoft Sales Certification Week (Americas, Spanish)",
-      "updatedAt": "2026-12-17T06:15:07.432Z",
+      "updatedAt": "2026-12-17T18:15:07.541Z",
       "validity": "Check the LevelUp email for the expiry date"
     },
     {
